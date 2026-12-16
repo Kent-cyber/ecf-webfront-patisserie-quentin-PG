@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Concours de Patisserie</title>
+    <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
     <div id="concours">
@@ -11,20 +12,141 @@
         <header class="top bg-light">
             <span>🎂</span>
             <div class="top__title">
-                <a href="index.html">Sweet Challenge</a>
+                <h1><a href="index.html">Sweet Challenge</a></h1>
                 <span>Les Toqués du Sucre</span>
             </div>
         </header>
 
-        <main>
-            <!-- Votre code ici --> 
+        <main class="container">
+            <!-- Contenu principal --> 
+            <section class="introduction">
+                <section>
+                    <span>Concours annuel - Édition 2026</span>
+                    <h2>Sweet Challenge : la créativité pâtissière à l'honneur</h2>
+                    <p>Organisé chaque année par l'association <strong>Les Toqués du Sucre</strong>, le concours réunit six pâtissiers amateurs passionnés. Chaque candidat présente une création originale devant un jury de quatre professionnels selon trois critères notés sur 20.</p>
+                </section>
+                <img src="./data/header.jpg" alt="présentation de plusieurs pâtisseries">
+            </section>
+
+            <h2>Les six candidats et leurs créations</h2>
+            <p>Découvrez les six pâtissiers amateurs sélectionnés cette année et la pâtisserie signature présentée au jury.</p>
+
+            <section class="creation">
+                <article>
+                    <img src="./data/camille_laurent.jpg" alt="tartelette Yuzu et meringue Croquante">
+                    <h3>Camille Laurent</h3>
+                    <span>Tartelette Yuzu & Meringue Croquante</span>
+                </article>
+
+                <article>
+                    <img src="./data/lucas_bernard.jpg" alt="Paris-Brest praliné noisette">
+                    <h3>Lucas Bernard</h3>
+                    <span>Paris-Brest Praliné Noisette</span>
+                </article>
+
+                <article>
+                    <img src="./data/ines_benali.jpg" alt="entremet framboise et pistache">
+                    <h3>Inès Benali</h3>
+                    <span>Entremet Framboise & Pistache</span>
+                </article>
+
+                <article>
+                    <img src="./data/theo_moreau.jpg" alt="mille-feuille vanille bourbon">
+                    <h3>Théo Moreau</h3>
+                    <span>Mille-Feuille Vanille Bourbon</span>
+                </article>
+
+                <article>
+                    <img src="./data/chloe_petit.jpg" alt="Saint-Honoré caramel beurre salé">
+                    <h3>Chloé Petit</h3>
+                    <span>Saint-Honoré Caramel Beurre Salé</span>
+                </article>
+
+                <article>
+                    <img src="./data/hugo_lefevre.jpg" alt="forêt noire revisitée griotte">
+                    <h3>Hugo Lefèvre</h3>
+                    <span>Forêt Noire Revisitée Griotte</span>
+                </article>
+            </section>
+
+            <section class="ranking">
+                <h2>Classement général des six candidats</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rang</th>
+                            <th>Candidat</th>
+                            <th>Pâtisserie</th>
+                            <th>Goût</th>
+                            <th>Présentation</th>
+                            <th>Originalité</th>
+                            <th>Moyenne générale</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td ><span class="gold">1er</span></td>
+                            <td>Camille Laurent</td>
+                            <td>Tartelette Yuzu & Meringue Croquante</td>
+                            <td>18,5 / 20</td>
+                            <td>17,8 / 20</td>
+                            <td>18,8 / 20</td>
+                            <td>18,3 / 20</td>
+                        </tr>
+                        <tr>
+                            <td><span class="silver">2e</span></td>
+                            <td>Lucas Bernard</td>
+                            <td>Paris-Brest Praliné Noisette</td>
+                            <td>18,0 / 20</td>
+                            <td>17,5 / 20</td>
+                            <td>16,8 / 20</td>
+                            <td>17,4 / 20</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bronze">3e</span></td>
+                            <td>Inès Benali</td>
+                            <td>Entremet Framboise & Pistache</td>
+                            <td>16,8 / 20</td>
+                            <td>18,0 / 20</td>
+                            <td>17,0 / 20</td>
+                            <td>17,3 / 20</td>
+                        </tr>
+                        <tr>
+                            <td>4e</td>
+                            <td>Théo Moreau</td>
+                            <td>Mille-Feuille Vanille Bourbon</td>
+                            <td>17,3 / 20</td>
+                            <td>16,5 / 20</td>
+                            <td>16,0 / 20</td>
+                            <td>16,6 / 20</td>
+                        </tr>
+                        <tr>
+                            <td>5e</td>
+                            <td>Chloé Petit</td>
+                            <td>Saint-Honoré Caramel Beurre Salé</td>
+                            <td>16,0 / 20</td>
+                            <td>16,8 / 20</td>
+                            <td>15,8 / 20</td>
+                            <td>16,2 / 20</td>
+                        </tr>
+                        <tr>
+                            <td>6e</td>
+                            <td>Hugo Lefèvre</td>
+                            <td>Forêt Noire Revisitée Griotte</td>
+                            <td>15,5 / 20</td>
+                            <td>15,8 / 20</td>
+                            <td>16,3 / 20</td>
+                            <td>15,8 / 20</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
         </main>
 
-        <footer>
-            <!-- Votre code ici --> 
+        <footer class="bg-light">
+            © 2026 Les Toqués du Sucre -- Concours Sweet Challenge
         </footer>
-        
-
     </div>
 </body>
 </html>
